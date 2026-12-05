@@ -38,13 +38,6 @@
             layers = <0>;
         };
 
-        CallMouse {
-            bindings = <&mo 4>;
-            key-positions = <36 53>;
-            require-prior-idle-ms = <200>;
-            layers = <0>;
-        };
-
         Enter {
             bindings = <&kp ENTER>;
             key-positions = <53 36>;
